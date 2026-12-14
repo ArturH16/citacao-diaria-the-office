@@ -1,0 +1,20 @@
+{
+  "name": "citacao_diaria_the_office_diaria",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/app.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.22.0",
+    "express": "^5.3.0",
+    "express-handlebars": "^9.0.6",
+    "nodemon": "^3.1.14"
+  }
+}
